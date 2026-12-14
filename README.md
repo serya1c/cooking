@@ -18,6 +18,7 @@
 | [Маринады для шашлыка: свинина и курица](marynady-dlya-shashlyka/) | ~15 мин + маринование | 4,4 кг мяса | `marynady-dlya-shashlyka` |
 | [Салат Харбин (Хэйхэ)](salat-harbin/) | ~40 мин | 4 порции | `salat-harbin` |
 | [Сдобные сахарные булочки](saharnye-bulochki/) | ~2 ч | 7 шт по 60 г | `saharnye-bulochki` |
+| [Суп с фрикадельками и вермишелью](sup-s-frikadelkami-i-vermishelyu/) | ~45 мин | 2,5 л, 8 порций | `sup-s-frikadelkami-i-vermishelyu` |
 
 ## Структура
 
